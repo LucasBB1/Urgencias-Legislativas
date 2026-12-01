@@ -1,0 +1,59 @@
+﻿modelo,termino,hr,ee_robusto,p,n,eventos
+c1,urgSimple,1.246,0.155,0.156,24836,1062
+c1,urgSuma,5.278,0.106,1.15e-55,24836,1062
+c1,urgDiscusión inmediata,48.204,0.12,2.52e-230,24836,1062
+c1,tipo_proyectoLey de presupuestos,15.604,0.198,1.13e-43,24836,1062
+c1,tipo_proyectoReajuste,1.844,0.209,0.00349,24836,1062
+c1,tipo_proyectoReforma constitucional,0.434,0.312,0.00737,24836,1062
+c1,camara_origenSenado,0.755,0.077,0.000256,24836,1062
+c2,urgSimple,1.385,0.166,0.0501,24836,1062
+c2,urgSuma,5.171,0.111,1.85e-49,24836,1062
+c2,urgDiscusión inmediata,42.428,0.138,2.21e-163,24836,1062
+c2,post_t,0.255,0.219,4.19e-10,24836,1062
+c2,tipo_proyectoLey de presupuestos,17.049,0.159,1.97e-71,24836,1062
+c2,tipo_proyectoReajuste,1.742,0.218,0.0107,24836,1062
+c2,tipo_proyectoReforma constitucional,0.484,0.329,0.0272,24836,1062
+c2,camara_origenSenado,0.789,0.08,0.00301,24836,1062
+c2,urgSimple:post_t,1.012,0.392,0.977,24836,1062
+c2,urgSuma:post_t,0.975,0.256,0.922,24836,1062
+c2,urgDiscusión inmediata:post_t,1,0.258,1,24836,1062
+c3,urg_activa,6.461,0.099,6.03e-79,24836,1062
+c3,post_t,0.236,0.215,2.1e-11,24836,1062
+c3,tipo_proyectoLey de presupuestos,18.982,0.129,1.6e-114,24836,1062
+c3,tipo_proyectoReajuste,5.788,0.189,1.64e-20,24836,1062
+c3,tipo_proyectoReforma constitucional,0.439,0.306,0.00717,24836,1062
+c3,camara_origenSenado,0.7,0.078,4.55e-06,24836,1062
+c3,urg_activa:post_t,2.137,0.225,0.000723,24836,1062
+c4,urgSimple,1.109,0.193,0.591,24836,1062
+c4,urgSuma,4.507,0.165,8.46e-20,24836,1062
+c4,urgDiscusión inmediata,40.085,0.188,3.86e-86,24836,1062
+c4,acum_c1 a 3,1.125,0.175,0.502,24836,1062
+c4,acum_c4 a 9,1.172,0.194,0.413,24836,1062
+c4,acum_c10 o más,1.533,0.242,0.0769,24836,1062
+c4,tipo_proyectoLey de presupuestos,15.312,0.198,2.28e-43,24836,1062
+c4,tipo_proyectoReajuste,1.883,0.209,0.0025,24836,1062
+c4,tipo_proyectoReforma constitucional,0.446,0.31,0.00919,24836,1062
+c4,camara_origenSenado,0.753,0.077,0.000236,24836,1062
+c5,urg_activa,3.994,0.149,1.72e-20,24836,1062
+c5,gob_tPiñera I,0.626,0.168,0.00524,24836,1062
+c5,gob_tBachelet II,0.358,0.203,3.86e-07,24836,1062
+c5,gob_tPiñera II,0.143,0.319,1.03e-09,24836,1062
+c5,gob_tBoric,0.078,0.455,2.04e-08,24836,1062
+c5,gob_tKast,0.556,0.438,0.18,24836,1062
+c5,tipo_proyectoLey de presupuestos,18.482,0.162,1.63e-72,24836,1062
+c5,tipo_proyectoReajuste,6.043,0.183,7.1e-23,24836,1062
+c5,tipo_proyectoReforma constitucional,0.431,0.309,0.00641,24836,1062
+c5,camara_origenSenado,0.708,0.079,1.32e-05,24836,1062
+c5,urg_activa:gob_tPiñera I,1.436,0.21,0.0849,24836,1062
+c5,urg_activa:gob_tBachelet II,3.43,0.236,1.81e-07,24836,1062
+c5,urg_activa:gob_tPiñera II,3.801,0.34,8.41e-05,24836,1062
+c5,urg_activa:gob_tBoric,6.32,0.471,9.04e-05,24836,1062
+c5,urg_activa:gob_tKast,0.847,0.471,0.724,24836,1062
+c6,urg_activa,6.37,0.087,2.54e-101,25906,1313
+c6,post_t,0.678,0.106,0.000233,25906,1313
+c6,tipo_proyectoLey de presupuestos,18.442,0.094,1.88e-211,25906,1313
+c6,tipo_proyectoReajuste,6.453,0.216,5.54e-18,25906,1313
+c6,tipo_proyectoReforma constitucional,0.427,0.308,0.00586,25906,1313
+c6,tipo_proyectoTratado o acuerdo internacional,3.007,0.08,4.3e-43,25906,1313
+c6,camara_origenSenado,0.727,0.075,2.28e-05,25906,1313
+c6,urg_activa:post_t,0.76,0.124,0.0268,25906,1313
